@@ -1,0 +1,18 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+
+# Generated Workspaces
+backend/workspaces/*
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.env
+
+# OS & IDE
+.DS_Store
+.vscode/

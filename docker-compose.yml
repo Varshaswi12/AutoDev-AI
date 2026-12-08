@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: autodev_postgres
+    restart: always
+    environment:
+      POSTGRES_USER: autodev_user
+      POSTGRES_PASSWORD: autodev_password
+      POSTGRES_DB: autodev_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
